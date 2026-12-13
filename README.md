@@ -6,7 +6,28 @@ Files and QR code pictures are scanned inside the app.
 
 Final Year Project, Universiti Tenaga Nasional (UNITEN), College of Computing and Informatics.
 
+**Everything is in one place: https://github.com/mustafa24999/Fyp-instlation-guideline-**
+
 The same guide with pictures of each step is in **`ThreatSift_Installation_Guide.pdf`**.
+
+## Briefing
+
+| | |
+|---|---|
+| What it does | Stops a link clicked in another app before it opens, checks it on the PC and gives a 0 to 10 score with plain reasons. Files and QR code pictures are checked inside the app. |
+| How it decides | Fixed-weight rules, two local AI models (a fine-tuned Qwen2.5 language model for website names, run by Ollama, and a Random Forest for Windows programs trained on EMBER2024) and, when online and switched on, VirusTotal. The same input always gets the same score. |
+| Privacy | Everything runs on the PC. Only a link or a file's SHA-256 fingerprint goes to VirusTotal, and only when VirusTotal is switched on. |
+| Built with | Python, FastAPI (local engine), PyQt6 (desktop app), SQLite, Ollama, Inno Setup (installer) |
+| Tested | 311 automated tests; 52,570 unseen PhiUSIIL website names; a safe file test set; 110 Malaysian links (33 of 37 trick links warned, no false alarm on 73 genuine links) |
+
+**What is in this repository**
+
+| Item | Where |
+|---|---|
+| Ready-to-install program | `release/ThreatSift-Setup.exe` |
+| Language model and its installer | `install/` |
+| Installation and running guide | this page, and `ThreatSift_Installation_Guide.pdf` |
+| All source code | `backend/`, `desktop/`, `ai/`, `evaluation/`, `tests/` |
 
 ---
 
