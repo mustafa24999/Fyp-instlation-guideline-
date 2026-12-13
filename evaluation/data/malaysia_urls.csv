@@ -1,0 +1,111 @@
+url,should_warn,group,technique,source,checked
+https://www.maybank2u.com.my/,no,official,home page,brands.py official list,yes
+https://www.maybank.com/,no,official,home page,brands.py official list,yes
+https://www.cimbclicks.com.my/,no,official,home page,brands.py official list,yes
+https://www.cimb.com.my/,no,official,home page,brands.py official list,yes
+https://www.cimb.com/,no,official,home page,brands.py official list,yes
+https://www.pbebank.com/,no,official,home page,brands.py official list,yes
+https://www.rhbgroup.com/,no,official,home page,brands.py official list,yes
+https://www.rhb.com.my/,no,official,home page,brands.py official list,yes
+https://www.hlb.com.my/,no,official,home page,brands.py official list,yes
+https://www.bankislam.com/,no,official,home page,brands.py official list,yes
+https://www.ambank.com.my/,no,official,home page,brands.py official list,yes
+https://www.mybsn.com.my/,no,official,home page,brands.py official list,yes
+https://www.touchngo.com.my/,no,official,home page,brands.py official list,yes
+https://www.tngdigital.com.my/,no,official,home page,brands.py official list,yes
+https://shopee.com.my/,no,official,home page,brands.py official list,yes
+https://www.lazada.com.my/,no,official,home page,brands.py official list,yes
+https://www.pos.com.my/,no,official,home page,brands.py official list,yes
+https://www.jtexpress.my/,no,official,home page,brands.py official list,yes
+https://www.hasil.gov.my/,no,official,home page,brands.py official list,yes
+https://www.jpj.gov.my/,no,official,home page,brands.py official list,yes
+https://www.myeg.com.my/,no,official,home page,brands.py official list,yes
+https://www.rmp.gov.my/,no,official,home page,brands.py official list,yes
+https://www.kwsp.gov.my/,no,official,home page,brands.py official list,yes
+https://www.moh.gov.my/,no,official,home page,brands.py official list,yes
+https://www.tnb.com.my/,no,official,home page,brands.py official list,yes
+https://unifi.com.my/,no,official,home page,brands.py official list,yes
+https://www.tm.com.my/,no,official,home page,brands.py official list,yes
+https://www.maxis.com.my/,no,official,home page,brands.py official list,yes
+https://www.celcomdigi.com/,no,official,home page,brands.py official list,yes
+https://www.uniten.edu.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.um.edu.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.ukm.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.upm.edu.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.usm.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.utm.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.uitm.edu.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.mmu.edu.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.thestar.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.nst.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.malaymail.com/,no,legit,home page,well-known Malaysian website,yes
+https://www.bernama.com/,no,legit,home page,well-known Malaysian website,yes
+https://www.freemalaysiatoday.com/,no,legit,home page,well-known Malaysian website,yes
+https://www.malaysiakini.com/,no,legit,home page,well-known Malaysian website,yes
+https://www.bharian.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.sinarharian.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.malaysia.gov.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.bnm.gov.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.mcmc.gov.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.moe.gov.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.jpn.gov.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.perkeso.gov.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.ptptn.gov.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.cybersecurity.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.airasia.com/,no,legit,home page,well-known Malaysian website,yes
+https://www.malaysiaairlines.com/,no,legit,home page,well-known Malaysian website,yes
+https://www.mudah.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.astro.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.petronas.com/,no,legit,home page,well-known Malaysian website,yes
+https://www.ktmb.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.zalora.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.umobile.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.ocbc.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.uob.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.hsbc.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.alliancebank.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.bankrakyat.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.muamalat.com.my/,no,legit,home page,well-known Malaysian website,yes
+https://www.ocbc.com.my/login,no,legit,login path added for testing (page may not exist),well-known Malaysian website,yes
+https://www.uob.com.my/login,no,legit,login path added for testing (page may not exist),well-known Malaysian website,yes
+https://www.hsbc.com.my/login,no,legit,login path added for testing (page may not exist),well-known Malaysian website,yes
+https://www.alliancebank.com.my/login,no,legit,login path added for testing (page may not exist),well-known Malaysian website,yes
+https://www.bankrakyat.com.my/login,no,legit,login path added for testing (page may not exist),well-known Malaysian website,yes
+https://www.muamalat.com.my/login,no,legit,login path added for testing (page may not exist),well-known Malaysian website,yes
+https://maybank2u.com.my.secure-login.net/home,yes,trick,real site name used as a subdomain,made up for this test (never visited),yes
+https://www.cimbclicks.com.my.verify-account.info/,yes,trick,real site name used as a subdomain,made up for this test (never visited),yes
+https://tngdigital.com.my.ewallet-reward.com/claim,yes,trick,real site name used as a subdomain,made up for this test (never visited),yes
+https://maybank2u-rewards.com/,yes,trick,brand name plus a word,made up for this test (never visited),yes
+https://cimb-secure-login.com/,yes,trick,brand name plus a word,made up for this test (never visited),yes
+https://lhdn-refund.com/claim,yes,trick,brand name plus a word,made up for this test (never visited),yes
+https://poslaju-parcel.com/track,yes,trick,brand name plus a word,made up for this test (never visited),yes
+https://shopee-voucher.net/,yes,trick,brand name plus a word,made up for this test (never visited),yes
+https://touchngo-ewallet.com/verify,yes,trick,brand name plus a word,made up for this test (never visited),yes
+https://tnb-bill.com/payment,yes,trick,brand name plus a word,made up for this test (never visited),yes
+https://jpj-saman.com/bayar,yes,trick,brand name plus a Malay word,made up for this test (never visited),yes
+https://kwsp-pengeluaran.com/semak,yes,trick,brand name plus a Malay word,made up for this test (never visited),yes
+https://pdrm-saman.com/semakan,yes,trick,brand name plus a Malay word,made up for this test (never visited),yes
+https://myeg-bayaran.com/,yes,trick,brand name plus a Malay word,made up for this test (never visited),yes
+https://lhdn-bayaran-balik.com/tuntutan,yes,trick,brand name plus a Malay word,made up for this test (never visited),yes
+https://www.maybnak2u.com.my/,yes,trick,two letters swapped,made up for this test (never visited),yes
+https://www.cimbclick.com.my/,yes,trick,one letter missing,made up for this test (never visited),yes
+https://www.pbebankk.com/,yes,trick,one letter added,made up for this test (never visited),yes
+https://www.touchnqo.com.my/,yes,trick,one letter changed,made up for this test (never visited),yes
+https://www.rnaybank2u.com.my/,yes,trick,'rn' looks like 'm',made up for this test (never visited),yes
+https://www.cimbc1icks.com.my/,yes,trick,'1' instead of 'l',made up for this test (never visited),yes
+https://www.sh0pee.com.my/,yes,trick,'0' instead of 'o',made up for this test (never visited),yes
+https://www.xn--mybank2u-16g.com/,yes,trick,look-alike Cyrillic letter (displays as maybank2u.com),made up for this test (never visited),yes
+https://xn--shpee-kye.com/,yes,trick,look-alike Cyrillic letter (displays as shopee.com),made up for this test (never visited),yes
+https://www.maybank2u.corn.my/,yes,trick,'corn' looks like 'com',made up for this test (never visited),yes
+http://203.0.113.45/maybank2u/login,yes,trick,IP address instead of a name (documentation range),made up for this test (never visited),yes
+http://198.51.100.23/tngdigital/verify.php,yes,trick,IP address instead of a name (documentation range),made up for this test (never visited),yes
+https://www.maybank2u.com.my@203.0.113.7/login,yes,trick,'@' trick (the browser goes to the address after @),made up for this test (never visited),yes
+https://secure.login.update.cimb.account-check.com/,yes,trick,many subdomains,made up for this test (never visited),yes
+https://shopee-mall-promo.com/campaign/2026/flash-sale/redeem?session=8f2c1e9a7b6d4c3e2f1a0b9c8d7e6f5a,yes,trick,very long link,made up for this test (never visited),yes
+https://sites.google.com/view/maybank2u-secure-login,yes,trick,page on a free website builder (Google Sites),made up for this test (never visited),yes
+https://maybank2u-login.web.app/,yes,trick,free hosting (Firebase),made up for this test (never visited),yes
+https://cimbclicks-verify.pages.dev/,yes,trick,free hosting (Cloudflare Pages),made up for this test (never visited),yes
+https://myeg-renew.blogspot.com/,yes,trick,free blog (Blogspot),made up for this test (never visited),yes
+https://m2u-rewards.com/,yes,trick,brand nickname not in the brand list (M2U),made up for this test (never visited),yes
+https://bantuan-rahmah-tunai.com/daftar,yes,trick,aid-payment lure with no brand name,made up for this test (never visited),yes
+https://sumbangan-tunai-rahmah.net/semak,yes,trick,aid-payment lure with no brand name,made up for this test (never visited),yes

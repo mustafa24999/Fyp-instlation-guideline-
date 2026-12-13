@@ -1,0 +1,4 @@
+# Only needed to RE-TRAIN the model (ai/train_url_model.py). The app itself does not need these.
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26

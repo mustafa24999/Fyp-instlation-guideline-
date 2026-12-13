@@ -1,0 +1,5 @@
+# A frozen test list is checked by its exact SHA-256 fingerprint (evaluation/freeze_list.py). Git on Windows
+# (core.autocrlf = true) would otherwise rewrite its line endings on checkout and change that fingerprint,
+# so these files are always kept byte for byte as they were committed.
+evaluation/data/malaysia_real_scams.csv -text
+evaluation/data/*.frozen.json -text

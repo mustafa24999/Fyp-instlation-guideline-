@@ -1,0 +1,2554 @@
+{
+  "created": "2026-11-24",
+  "seconds": 332,
+  "rule": {
+    "max_false_alarm_rate": 0.02,
+    "max_file_mb": 8.0,
+    "pick": "highest recall, then fewest nodes",
+    "data": "training 70 % only, 5-fold CV"
+  },
+  "grid": {
+    "class_weight": [
+      null,
+      "balanced_subsample"
+    ],
+    "n_estimators": [
+      60,
+      150
+    ],
+    "max_depth": [
+      14,
+      20,
+      28
+    ],
+    "min_samples_leaf": [
+      5,
+      10
+    ]
+  },
+  "cutoffs": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6
+  ],
+  "first_model": {
+    "setting": {
+      "class_weight": null,
+      "n_estimators": 60,
+      "max_depth": 14,
+      "min_samples_leaf": 5
+    },
+    "at_0.5": {
+      "cutoff": 0.5,
+      "recall": 0.3552,
+      "false_alarm_rate": 0.0184,
+      "precision": 0.8636,
+      "tp": 10749,
+      "fp": 1698,
+      "fn": 19515,
+      "tn": 90700
+    },
+    "roc_auc": 0.8039
+  },
+  "chosen": {
+    "setting": {
+      "class_weight": null,
+      "n_estimators": 60,
+      "max_depth": 28,
+      "min_samples_leaf": 5
+    },
+    "cutoff": {
+      "cutoff": 0.55,
+      "recall": 0.3684,
+      "false_alarm_rate": 0.0186,
+      "precision": 0.8667,
+      "tp": 11149,
+      "fp": 1714,
+      "fn": 19115,
+      "tn": 90684
+    },
+    "roc_auc": 0.8124,
+    "nodes": 223848,
+    "file_mb": 1.95
+  },
+  "results": [
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 60,
+        "max_depth": 14,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8039,
+      "nodes": 46738,
+      "file_mb": 0.38,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7549,
+          "false_alarm_rate": 0.3306,
+          "precision": 0.4278,
+          "tp": 22845,
+          "fp": 30550,
+          "fn": 7419,
+          "tn": 61848
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6,
+          "false_alarm_rate": 0.1594,
+          "precision": 0.5521,
+          "tp": 18158,
+          "fp": 14729,
+          "fn": 12106,
+          "tn": 77669
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5283,
+          "false_alarm_rate": 0.1006,
+          "precision": 0.6323,
+          "tp": 15989,
+          "fp": 9297,
+          "fn": 14275,
+          "tn": 83101
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.4787,
+          "false_alarm_rate": 0.0679,
+          "precision": 0.6978,
+          "tp": 14486,
+          "fp": 6275,
+          "fn": 15778,
+          "tn": 86123
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4346,
+          "false_alarm_rate": 0.0459,
+          "precision": 0.7561,
+          "tp": 13153,
+          "fp": 4242,
+          "fn": 17111,
+          "tn": 88156
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.3933,
+          "false_alarm_rate": 0.0291,
+          "precision": 0.8156,
+          "tp": 11903,
+          "fp": 2691,
+          "fn": 18361,
+          "tn": 89707
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3552,
+          "false_alarm_rate": 0.0184,
+          "precision": 0.8636,
+          "tp": 10749,
+          "fp": 1698,
+          "fn": 19515,
+          "tn": 90700
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3222,
+          "false_alarm_rate": 0.0115,
+          "precision": 0.9015,
+          "tp": 9752,
+          "fp": 1066,
+          "fn": 20512,
+          "tn": 91332
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.2903,
+          "false_alarm_rate": 0.0072,
+          "precision": 0.93,
+          "tp": 8786,
+          "fp": 661,
+          "fn": 21478,
+          "tn": 91737
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 60,
+        "max_depth": 14,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8034,
+      "nodes": 33610,
+      "file_mb": 0.28,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7623,
+          "false_alarm_rate": 0.3429,
+          "precision": 0.4214,
+          "tp": 23070,
+          "fp": 31680,
+          "fn": 7194,
+          "tn": 60718
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6016,
+          "false_alarm_rate": 0.1631,
+          "precision": 0.5471,
+          "tp": 18207,
+          "fp": 15071,
+          "fn": 12057,
+          "tn": 77327
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5321,
+          "false_alarm_rate": 0.1042,
+          "precision": 0.6258,
+          "tp": 16104,
+          "fp": 9628,
+          "fn": 14160,
+          "tn": 82770
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.479,
+          "false_alarm_rate": 0.0689,
+          "precision": 0.6948,
+          "tp": 14497,
+          "fp": 6367,
+          "fn": 15767,
+          "tn": 86031
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.432,
+          "false_alarm_rate": 0.0461,
+          "precision": 0.7543,
+          "tp": 13075,
+          "fp": 4259,
+          "fn": 17189,
+          "tn": 88139
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.3888,
+          "false_alarm_rate": 0.0292,
+          "precision": 0.8133,
+          "tp": 11768,
+          "fp": 2701,
+          "fn": 18496,
+          "tn": 89697
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3492,
+          "false_alarm_rate": 0.0179,
+          "precision": 0.8648,
+          "tp": 10569,
+          "fp": 1652,
+          "fn": 19695,
+          "tn": 90746
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.318,
+          "false_alarm_rate": 0.0113,
+          "precision": 0.9019,
+          "tp": 9623,
+          "fp": 1047,
+          "fn": 20641,
+          "tn": 91351
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.2877,
+          "false_alarm_rate": 0.0074,
+          "precision": 0.9276,
+          "tp": 8708,
+          "fp": 680,
+          "fn": 21556,
+          "tn": 91718
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 60,
+        "max_depth": 20,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8103,
+      "nodes": 116412,
+      "file_mb": 1.03,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7586,
+          "false_alarm_rate": 0.3263,
+          "precision": 0.4323,
+          "tp": 22959,
+          "fp": 30150,
+          "fn": 7305,
+          "tn": 62248
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6304,
+          "false_alarm_rate": 0.1801,
+          "precision": 0.5341,
+          "tp": 19078,
+          "fp": 16642,
+          "fn": 11186,
+          "tn": 75756
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5481,
+          "false_alarm_rate": 0.1086,
+          "precision": 0.6232,
+          "tp": 16588,
+          "fp": 10031,
+          "fn": 13676,
+          "tn": 82367
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.4937,
+          "false_alarm_rate": 0.0723,
+          "precision": 0.6911,
+          "tp": 14941,
+          "fp": 6677,
+          "fn": 15323,
+          "tn": 85721
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4497,
+          "false_alarm_rate": 0.0486,
+          "precision": 0.7519,
+          "tp": 13611,
+          "fp": 4492,
+          "fn": 16653,
+          "tn": 87906
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.4135,
+          "false_alarm_rate": 0.0327,
+          "precision": 0.8054,
+          "tp": 12513,
+          "fp": 3023,
+          "fn": 17751,
+          "tn": 89375
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3804,
+          "false_alarm_rate": 0.0225,
+          "precision": 0.8469,
+          "tp": 11512,
+          "fp": 2081,
+          "fn": 18752,
+          "tn": 90317
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3498,
+          "false_alarm_rate": 0.0155,
+          "precision": 0.8811,
+          "tp": 10586,
+          "fp": 1428,
+          "fn": 19678,
+          "tn": 90970
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.3231,
+          "false_alarm_rate": 0.0102,
+          "precision": 0.9118,
+          "tp": 9777,
+          "fp": 946,
+          "fn": 20487,
+          "tn": 91452
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 60,
+        "max_depth": 20,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8094,
+      "nodes": 72786,
+      "file_mb": 0.64,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7597,
+          "false_alarm_rate": 0.3288,
+          "precision": 0.4308,
+          "tp": 22992,
+          "fp": 30381,
+          "fn": 7272,
+          "tn": 62017
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6375,
+          "false_alarm_rate": 0.1863,
+          "precision": 0.5285,
+          "tp": 19293,
+          "fp": 17213,
+          "fn": 10971,
+          "tn": 75185
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5523,
+          "false_alarm_rate": 0.1138,
+          "precision": 0.6138,
+          "tp": 16716,
+          "fp": 10519,
+          "fn": 13548,
+          "tn": 81879
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.4946,
+          "false_alarm_rate": 0.0732,
+          "precision": 0.6887,
+          "tp": 14969,
+          "fp": 6765,
+          "fn": 15295,
+          "tn": 85633
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4499,
+          "false_alarm_rate": 0.0494,
+          "precision": 0.7487,
+          "tp": 13616,
+          "fp": 4569,
+          "fn": 16648,
+          "tn": 87829
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.4109,
+          "false_alarm_rate": 0.0334,
+          "precision": 0.8011,
+          "tp": 12436,
+          "fp": 3088,
+          "fn": 17828,
+          "tn": 89310
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3766,
+          "false_alarm_rate": 0.0223,
+          "precision": 0.8472,
+          "tp": 11396,
+          "fp": 2056,
+          "fn": 18868,
+          "tn": 90342
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.346,
+          "false_alarm_rate": 0.0149,
+          "precision": 0.8838,
+          "tp": 10470,
+          "fp": 1376,
+          "fn": 19794,
+          "tn": 91022
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.3165,
+          "false_alarm_rate": 0.0098,
+          "precision": 0.9138,
+          "tp": 9578,
+          "fp": 903,
+          "fn": 20686,
+          "tn": 91495
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 60,
+        "max_depth": 28,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8124,
+      "nodes": 223848,
+      "file_mb": 1.95,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7511,
+          "false_alarm_rate": 0.3147,
+          "precision": 0.4388,
+          "tp": 22732,
+          "fp": 29074,
+          "fn": 7532,
+          "tn": 63324
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6528,
+          "false_alarm_rate": 0.1966,
+          "precision": 0.521,
+          "tp": 19756,
+          "fp": 18166,
+          "fn": 10508,
+          "tn": 74232
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5684,
+          "false_alarm_rate": 0.1205,
+          "precision": 0.6071,
+          "tp": 17202,
+          "fp": 11132,
+          "fn": 13062,
+          "tn": 81266
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.5101,
+          "false_alarm_rate": 0.0798,
+          "precision": 0.6766,
+          "tp": 15437,
+          "fp": 7377,
+          "fn": 14827,
+          "tn": 85021
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4664,
+          "false_alarm_rate": 0.0558,
+          "precision": 0.7325,
+          "tp": 14116,
+          "fp": 5155,
+          "fn": 16148,
+          "tn": 87243
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.4299,
+          "false_alarm_rate": 0.0389,
+          "precision": 0.7836,
+          "tp": 13012,
+          "fp": 3593,
+          "fn": 17252,
+          "tn": 88805
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3983,
+          "false_alarm_rate": 0.0268,
+          "precision": 0.8297,
+          "tp": 12055,
+          "fp": 2474,
+          "fn": 18209,
+          "tn": 89924
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3684,
+          "false_alarm_rate": 0.0186,
+          "precision": 0.8667,
+          "tp": 11149,
+          "fp": 1714,
+          "fn": 19115,
+          "tn": 90684
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.3412,
+          "false_alarm_rate": 0.0129,
+          "precision": 0.8965,
+          "tp": 10325,
+          "fp": 1192,
+          "fn": 19939,
+          "tn": 91206
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 60,
+        "max_depth": 28,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8119,
+      "nodes": 117044,
+      "file_mb": 1.08,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7597,
+          "false_alarm_rate": 0.3239,
+          "precision": 0.4344,
+          "tp": 22991,
+          "fp": 29932,
+          "fn": 7273,
+          "tn": 62466
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6558,
+          "false_alarm_rate": 0.2018,
+          "precision": 0.5156,
+          "tp": 19847,
+          "fp": 18646,
+          "fn": 10417,
+          "tn": 73752
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5725,
+          "false_alarm_rate": 0.1253,
+          "precision": 0.5994,
+          "tp": 17327,
+          "fp": 11582,
+          "fn": 12937,
+          "tn": 80816
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.5133,
+          "false_alarm_rate": 0.082,
+          "precision": 0.672,
+          "tp": 15534,
+          "fp": 7581,
+          "fn": 14730,
+          "tn": 84817
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4647,
+          "false_alarm_rate": 0.056,
+          "precision": 0.7311,
+          "tp": 14065,
+          "fp": 5174,
+          "fn": 16199,
+          "tn": 87224
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.4261,
+          "false_alarm_rate": 0.038,
+          "precision": 0.7862,
+          "tp": 12897,
+          "fp": 3507,
+          "fn": 17367,
+          "tn": 88891
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3881,
+          "false_alarm_rate": 0.0256,
+          "precision": 0.8323,
+          "tp": 11745,
+          "fp": 2367,
+          "fn": 18519,
+          "tn": 90031
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3581,
+          "false_alarm_rate": 0.0174,
+          "precision": 0.8708,
+          "tp": 10837,
+          "fp": 1608,
+          "fn": 19427,
+          "tn": 90790
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.3273,
+          "false_alarm_rate": 0.0117,
+          "precision": 0.9018,
+          "tp": 9905,
+          "fp": 1079,
+          "fn": 20359,
+          "tn": 91319
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 150,
+        "max_depth": 14,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8046,
+      "nodes": 110722,
+      "file_mb": 0.9,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7568,
+          "false_alarm_rate": 0.3328,
+          "precision": 0.4269,
+          "tp": 22905,
+          "fp": 30747,
+          "fn": 7359,
+          "tn": 61651
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6011,
+          "false_alarm_rate": 0.1596,
+          "precision": 0.5523,
+          "tp": 18191,
+          "fp": 14747,
+          "fn": 12073,
+          "tn": 77651
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5294,
+          "false_alarm_rate": 0.1024,
+          "precision": 0.6288,
+          "tp": 16022,
+          "fp": 9457,
+          "fn": 14242,
+          "tn": 82941
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.4802,
+          "false_alarm_rate": 0.0683,
+          "precision": 0.6973,
+          "tp": 14534,
+          "fp": 6308,
+          "fn": 15730,
+          "tn": 86090
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4318,
+          "false_alarm_rate": 0.0446,
+          "precision": 0.7602,
+          "tp": 13067,
+          "fp": 4123,
+          "fn": 17197,
+          "tn": 88275
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.3883,
+          "false_alarm_rate": 0.0276,
+          "precision": 0.8215,
+          "tp": 11753,
+          "fp": 2553,
+          "fn": 18511,
+          "tn": 89845
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3504,
+          "false_alarm_rate": 0.0176,
+          "precision": 0.8669,
+          "tp": 10606,
+          "fp": 1628,
+          "fn": 19658,
+          "tn": 90770
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3192,
+          "false_alarm_rate": 0.0108,
+          "precision": 0.9062,
+          "tp": 9661,
+          "fp": 1000,
+          "fn": 20603,
+          "tn": 91398
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.2879,
+          "false_alarm_rate": 0.0069,
+          "precision": 0.9314,
+          "tp": 8713,
+          "fp": 642,
+          "fn": 21551,
+          "tn": 91756
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 150,
+        "max_depth": 14,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8037,
+      "nodes": 82928,
+      "file_mb": 0.69,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7621,
+          "false_alarm_rate": 0.3422,
+          "precision": 0.4218,
+          "tp": 23063,
+          "fp": 31621,
+          "fn": 7201,
+          "tn": 60777
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6029,
+          "false_alarm_rate": 0.1622,
+          "precision": 0.549,
+          "tp": 18245,
+          "fp": 14989,
+          "fn": 12019,
+          "tn": 77409
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5304,
+          "false_alarm_rate": 0.1035,
+          "precision": 0.6267,
+          "tp": 16052,
+          "fp": 9563,
+          "fn": 14212,
+          "tn": 82835
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.4796,
+          "false_alarm_rate": 0.0691,
+          "precision": 0.6946,
+          "tp": 14515,
+          "fp": 6383,
+          "fn": 15749,
+          "tn": 86015
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4311,
+          "false_alarm_rate": 0.0453,
+          "precision": 0.7569,
+          "tp": 13048,
+          "fp": 4190,
+          "fn": 17216,
+          "tn": 88208
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.3859,
+          "false_alarm_rate": 0.0284,
+          "precision": 0.8167,
+          "tp": 11679,
+          "fp": 2621,
+          "fn": 18585,
+          "tn": 89777
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3477,
+          "false_alarm_rate": 0.0177,
+          "precision": 0.8657,
+          "tp": 10524,
+          "fp": 1632,
+          "fn": 19740,
+          "tn": 90766
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3179,
+          "false_alarm_rate": 0.0111,
+          "precision": 0.9035,
+          "tp": 9622,
+          "fp": 1028,
+          "fn": 20642,
+          "tn": 91370
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.2878,
+          "false_alarm_rate": 0.0073,
+          "precision": 0.9284,
+          "tp": 8711,
+          "fp": 672,
+          "fn": 21553,
+          "tn": 91726
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8107,
+      "nodes": 290084,
+      "file_mb": 2.57,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.759,
+          "false_alarm_rate": 0.3252,
+          "precision": 0.4333,
+          "tp": 22971,
+          "fp": 30047,
+          "fn": 7293,
+          "tn": 62351
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.63,
+          "false_alarm_rate": 0.1774,
+          "precision": 0.5377,
+          "tp": 19065,
+          "fp": 16390,
+          "fn": 11199,
+          "tn": 76008
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5476,
+          "false_alarm_rate": 0.1081,
+          "precision": 0.624,
+          "tp": 16572,
+          "fp": 9987,
+          "fn": 13692,
+          "tn": 82411
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.4928,
+          "false_alarm_rate": 0.071,
+          "precision": 0.6944,
+          "tp": 14915,
+          "fp": 6564,
+          "fn": 15349,
+          "tn": 85834
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4501,
+          "false_alarm_rate": 0.0485,
+          "precision": 0.7524,
+          "tp": 13623,
+          "fp": 4482,
+          "fn": 16641,
+          "tn": 87916
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.4137,
+          "false_alarm_rate": 0.0324,
+          "precision": 0.8068,
+          "tp": 12519,
+          "fp": 2997,
+          "fn": 17745,
+          "tn": 89401
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3806,
+          "false_alarm_rate": 0.0224,
+          "precision": 0.8479,
+          "tp": 11517,
+          "fp": 2066,
+          "fn": 18747,
+          "tn": 90332
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3508,
+          "false_alarm_rate": 0.0151,
+          "precision": 0.8842,
+          "tp": 10616,
+          "fp": 1391,
+          "fn": 19648,
+          "tn": 91007
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.323,
+          "false_alarm_rate": 0.0101,
+          "precision": 0.913,
+          "tp": 9776,
+          "fp": 932,
+          "fn": 20488,
+          "tn": 91466
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.81,
+      "nodes": 180730,
+      "file_mb": 1.59,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7601,
+          "false_alarm_rate": 0.3287,
+          "precision": 0.431,
+          "tp": 23005,
+          "fp": 30373,
+          "fn": 7259,
+          "tn": 62025
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6361,
+          "false_alarm_rate": 0.1848,
+          "precision": 0.5299,
+          "tp": 19251,
+          "fp": 17076,
+          "fn": 11013,
+          "tn": 75322
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5525,
+          "false_alarm_rate": 0.1133,
+          "precision": 0.6151,
+          "tp": 16722,
+          "fp": 10466,
+          "fn": 13542,
+          "tn": 81932
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.4936,
+          "false_alarm_rate": 0.073,
+          "precision": 0.6891,
+          "tp": 14938,
+          "fp": 6741,
+          "fn": 15326,
+          "tn": 85657
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4499,
+          "false_alarm_rate": 0.0493,
+          "precision": 0.7492,
+          "tp": 13617,
+          "fp": 4558,
+          "fn": 16647,
+          "tn": 87840
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.4107,
+          "false_alarm_rate": 0.0327,
+          "precision": 0.8043,
+          "tp": 12428,
+          "fp": 3024,
+          "fn": 17836,
+          "tn": 89374
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3758,
+          "false_alarm_rate": 0.0221,
+          "precision": 0.8475,
+          "tp": 11373,
+          "fp": 2046,
+          "fn": 18891,
+          "tn": 90352
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3449,
+          "false_alarm_rate": 0.0147,
+          "precision": 0.885,
+          "tp": 10439,
+          "fp": 1356,
+          "fn": 19825,
+          "tn": 91042
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.3159,
+          "false_alarm_rate": 0.0097,
+          "precision": 0.9144,
+          "tp": 9560,
+          "fp": 895,
+          "fn": 20704,
+          "tn": 91503
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 150,
+        "max_depth": 28,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8128,
+      "nodes": 554748,
+      "file_mb": 4.82,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7545,
+          "false_alarm_rate": 0.3164,
+          "precision": 0.4386,
+          "tp": 22834,
+          "fp": 29231,
+          "fn": 7430,
+          "tn": 63167
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.6513,
+          "false_alarm_rate": 0.1957,
+          "precision": 0.5216,
+          "tp": 19711,
+          "fp": 18080,
+          "fn": 10553,
+          "tn": 74318
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5682,
+          "false_alarm_rate": 0.1197,
+          "precision": 0.6086,
+          "tp": 17195,
+          "fp": 11057,
+          "fn": 13069,
+          "tn": 81341
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.5102,
+          "false_alarm_rate": 0.0796,
+          "precision": 0.6773,
+          "tp": 15442,
+          "fp": 7358,
+          "fn": 14822,
+          "tn": 85040
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4655,
+          "false_alarm_rate": 0.0553,
+          "precision": 0.734,
+          "tp": 14089,
+          "fp": 5107,
+          "fn": 16175,
+          "tn": 87291
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.4307,
+          "false_alarm_rate": 0.0382,
+          "precision": 0.787,
+          "tp": 13035,
+          "fp": 3527,
+          "fn": 17229,
+          "tn": 88871
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3981,
+          "false_alarm_rate": 0.0267,
+          "precision": 0.83,
+          "tp": 12047,
+          "fp": 2467,
+          "fn": 18217,
+          "tn": 89931
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3679,
+          "false_alarm_rate": 0.0188,
+          "precision": 0.8652,
+          "tp": 11133,
+          "fp": 1734,
+          "fn": 19131,
+          "tn": 90664
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.3407,
+          "false_alarm_rate": 0.0127,
+          "precision": 0.8981,
+          "tp": 10311,
+          "fp": 1170,
+          "fn": 19953,
+          "tn": 91228
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": null,
+        "n_estimators": 150,
+        "max_depth": 28,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8123,
+      "nodes": 302684,
+      "file_mb": 2.78,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.7595,
+          "false_alarm_rate": 0.3238,
+          "precision": 0.4345,
+          "tp": 22986,
+          "fp": 29921,
+          "fn": 7278,
+          "tn": 62477
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.656,
+          "false_alarm_rate": 0.2019,
+          "precision": 0.5155,
+          "tp": 19852,
+          "fp": 18655,
+          "fn": 10412,
+          "tn": 73743
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.5731,
+          "false_alarm_rate": 0.125,
+          "precision": 0.6003,
+          "tp": 17343,
+          "fp": 11548,
+          "fn": 12921,
+          "tn": 80850
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.5124,
+          "false_alarm_rate": 0.0816,
+          "precision": 0.6727,
+          "tp": 15506,
+          "fp": 7543,
+          "fn": 14758,
+          "tn": 84855
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.4644,
+          "false_alarm_rate": 0.0557,
+          "precision": 0.732,
+          "tp": 14055,
+          "fp": 5146,
+          "fn": 16209,
+          "tn": 87252
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.427,
+          "false_alarm_rate": 0.0373,
+          "precision": 0.7897,
+          "tp": 12924,
+          "fp": 3442,
+          "fn": 17340,
+          "tn": 88956
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.3902,
+          "false_alarm_rate": 0.0254,
+          "precision": 0.8342,
+          "tp": 11810,
+          "fp": 2347,
+          "fn": 18454,
+          "tn": 90051
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.3585,
+          "false_alarm_rate": 0.0172,
+          "precision": 0.8725,
+          "tp": 10851,
+          "fp": 1586,
+          "fn": 19413,
+          "tn": 90812
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.3272,
+          "false_alarm_rate": 0.0113,
+          "precision": 0.9045,
+          "tp": 9901,
+          "fp": 1045,
+          "fn": 20363,
+          "tn": 91353
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 60,
+        "max_depth": 14,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.806,
+      "nodes": 55078,
+      "file_mb": 0.47,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9853,
+          "false_alarm_rate": 0.8572,
+          "precision": 0.2735,
+          "tp": 29818,
+          "fp": 79201,
+          "fn": 446,
+          "tn": 13197
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9778,
+          "false_alarm_rate": 0.8173,
+          "precision": 0.2815,
+          "tp": 29592,
+          "fp": 75519,
+          "fn": 672,
+          "tn": 16879
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9675,
+          "false_alarm_rate": 0.7663,
+          "precision": 0.2925,
+          "tp": 29280,
+          "fp": 70806,
+          "fn": 984,
+          "tn": 21592
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8924,
+          "false_alarm_rate": 0.5661,
+          "precision": 0.3405,
+          "tp": 27009,
+          "fp": 52305,
+          "fn": 3255,
+          "tn": 40093
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.8177,
+          "false_alarm_rate": 0.4195,
+          "precision": 0.3897,
+          "tp": 24746,
+          "fp": 38761,
+          "fn": 5518,
+          "tn": 53637
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.6956,
+          "false_alarm_rate": 0.2547,
+          "precision": 0.4721,
+          "tp": 21051,
+          "fp": 23535,
+          "fn": 9213,
+          "tn": 68863
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6197,
+          "false_alarm_rate": 0.1768,
+          "precision": 0.5344,
+          "tp": 18755,
+          "fp": 16340,
+          "fn": 11509,
+          "tn": 76058
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5533,
+          "false_alarm_rate": 0.1213,
+          "precision": 0.599,
+          "tp": 16745,
+          "fp": 11210,
+          "fn": 13519,
+          "tn": 81188
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.4998,
+          "false_alarm_rate": 0.0814,
+          "precision": 0.6679,
+          "tp": 15125,
+          "fp": 7520,
+          "fn": 15139,
+          "tn": 84878
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 60,
+        "max_depth": 14,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8048,
+      "nodes": 40820,
+      "file_mb": 0.36,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9848,
+          "false_alarm_rate": 0.8583,
+          "precision": 0.2732,
+          "tp": 29803,
+          "fp": 79303,
+          "fn": 461,
+          "tn": 13095
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9782,
+          "false_alarm_rate": 0.8206,
+          "precision": 0.2808,
+          "tp": 29604,
+          "fp": 75823,
+          "fn": 660,
+          "tn": 16575
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9706,
+          "false_alarm_rate": 0.7825,
+          "precision": 0.2889,
+          "tp": 29375,
+          "fp": 72303,
+          "fn": 889,
+          "tn": 20095
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.9014,
+          "false_alarm_rate": 0.5872,
+          "precision": 0.3346,
+          "tp": 27279,
+          "fp": 54255,
+          "fn": 2985,
+          "tn": 38143
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.8122,
+          "false_alarm_rate": 0.4141,
+          "precision": 0.3912,
+          "tp": 24580,
+          "fp": 38259,
+          "fn": 5684,
+          "tn": 54139
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.6985,
+          "false_alarm_rate": 0.2596,
+          "precision": 0.4685,
+          "tp": 21138,
+          "fp": 23983,
+          "fn": 9126,
+          "tn": 68415
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6234,
+          "false_alarm_rate": 0.1821,
+          "precision": 0.5286,
+          "tp": 18867,
+          "fp": 16827,
+          "fn": 11397,
+          "tn": 75571
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5553,
+          "false_alarm_rate": 0.1249,
+          "precision": 0.5928,
+          "tp": 16806,
+          "fp": 11542,
+          "fn": 13458,
+          "tn": 80856
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.4998,
+          "false_alarm_rate": 0.0829,
+          "precision": 0.6639,
+          "tp": 15125,
+          "fp": 7658,
+          "fn": 15139,
+          "tn": 84740
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 60,
+        "max_depth": 20,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8113,
+      "nodes": 136082,
+      "file_mb": 1.23,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9806,
+          "false_alarm_rate": 0.8217,
+          "precision": 0.281,
+          "tp": 29677,
+          "fp": 75927,
+          "fn": 587,
+          "tn": 16471
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9698,
+          "false_alarm_rate": 0.7731,
+          "precision": 0.2912,
+          "tp": 29351,
+          "fp": 71435,
+          "fn": 913,
+          "tn": 20963
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9389,
+          "false_alarm_rate": 0.666,
+          "precision": 0.3159,
+          "tp": 28416,
+          "fp": 61533,
+          "fn": 1848,
+          "tn": 30865
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8637,
+          "false_alarm_rate": 0.493,
+          "precision": 0.3646,
+          "tp": 26140,
+          "fp": 45550,
+          "fn": 4124,
+          "tn": 46848
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.7965,
+          "false_alarm_rate": 0.3774,
+          "precision": 0.4087,
+          "tp": 24106,
+          "fp": 34874,
+          "fn": 6158,
+          "tn": 57524
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.7047,
+          "false_alarm_rate": 0.2569,
+          "precision": 0.4733,
+          "tp": 21327,
+          "fp": 23734,
+          "fn": 8937,
+          "tn": 68664
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6234,
+          "false_alarm_rate": 0.1721,
+          "precision": 0.5426,
+          "tp": 18866,
+          "fp": 15906,
+          "fn": 11398,
+          "tn": 76492
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5514,
+          "false_alarm_rate": 0.1118,
+          "precision": 0.6177,
+          "tp": 16687,
+          "fp": 10326,
+          "fn": 13577,
+          "tn": 82072
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.4962,
+          "false_alarm_rate": 0.0738,
+          "precision": 0.6877,
+          "tp": 15017,
+          "fp": 6820,
+          "fn": 15247,
+          "tn": 85578
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 60,
+        "max_depth": 20,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8104,
+      "nodes": 82582,
+      "file_mb": 0.76,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9821,
+          "false_alarm_rate": 0.8302,
+          "precision": 0.2793,
+          "tp": 29721,
+          "fp": 76706,
+          "fn": 543,
+          "tn": 15692
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.973,
+          "false_alarm_rate": 0.7828,
+          "precision": 0.2893,
+          "tp": 29447,
+          "fp": 72328,
+          "fn": 817,
+          "tn": 20070
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.94,
+          "false_alarm_rate": 0.6723,
+          "precision": 0.3141,
+          "tp": 28449,
+          "fp": 62115,
+          "fn": 1815,
+          "tn": 30283
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8673,
+          "false_alarm_rate": 0.5027,
+          "precision": 0.3611,
+          "tp": 26247,
+          "fp": 46447,
+          "fn": 4017,
+          "tn": 45951
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.8,
+          "false_alarm_rate": 0.3864,
+          "precision": 0.4041,
+          "tp": 24211,
+          "fp": 35705,
+          "fn": 6053,
+          "tn": 56693
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.7106,
+          "false_alarm_rate": 0.262,
+          "precision": 0.4705,
+          "tp": 21507,
+          "fp": 24206,
+          "fn": 8757,
+          "tn": 68192
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6355,
+          "false_alarm_rate": 0.1833,
+          "precision": 0.5317,
+          "tp": 19232,
+          "fp": 16937,
+          "fn": 11032,
+          "tn": 75461
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5637,
+          "false_alarm_rate": 0.1222,
+          "precision": 0.6017,
+          "tp": 17060,
+          "fp": 11292,
+          "fn": 13204,
+          "tn": 81106
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.5033,
+          "false_alarm_rate": 0.0796,
+          "precision": 0.6743,
+          "tp": 15233,
+          "fp": 7359,
+          "fn": 15031,
+          "tn": 85039
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 60,
+        "max_depth": 28,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8123,
+      "nodes": 242240,
+      "file_mb": 2.15,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9729,
+          "false_alarm_rate": 0.7819,
+          "precision": 0.2896,
+          "tp": 29445,
+          "fp": 72245,
+          "fn": 819,
+          "tn": 20153
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9514,
+          "false_alarm_rate": 0.7025,
+          "precision": 0.3073,
+          "tp": 28794,
+          "fp": 64913,
+          "fn": 1470,
+          "tn": 27485
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9109,
+          "false_alarm_rate": 0.5936,
+          "precision": 0.3345,
+          "tp": 27566,
+          "fp": 54851,
+          "fn": 2698,
+          "tn": 37547
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.85,
+          "false_alarm_rate": 0.4646,
+          "precision": 0.3747,
+          "tp": 25725,
+          "fp": 42930,
+          "fn": 4539,
+          "tn": 49468
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.7723,
+          "false_alarm_rate": 0.3438,
+          "precision": 0.4239,
+          "tp": 23374,
+          "fp": 31768,
+          "fn": 6890,
+          "tn": 60630
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.693,
+          "false_alarm_rate": 0.2427,
+          "precision": 0.4832,
+          "tp": 20972,
+          "fp": 22428,
+          "fn": 9292,
+          "tn": 69970
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6166,
+          "false_alarm_rate": 0.1632,
+          "precision": 0.5531,
+          "tp": 18660,
+          "fp": 15079,
+          "fn": 11604,
+          "tn": 77319
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5488,
+          "false_alarm_rate": 0.1076,
+          "precision": 0.6256,
+          "tp": 16610,
+          "fp": 9939,
+          "fn": 13654,
+          "tn": 82459
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.4954,
+          "false_alarm_rate": 0.0717,
+          "precision": 0.6935,
+          "tp": 14994,
+          "fp": 6626,
+          "fn": 15270,
+          "tn": 85772
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 60,
+        "max_depth": 28,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8126,
+      "nodes": 134840,
+      "file_mb": 1.26,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9767,
+          "false_alarm_rate": 0.801,
+          "precision": 0.2854,
+          "tp": 29558,
+          "fp": 74009,
+          "fn": 706,
+          "tn": 18389
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9585,
+          "false_alarm_rate": 0.7239,
+          "precision": 0.3025,
+          "tp": 29008,
+          "fp": 66886,
+          "fn": 1256,
+          "tn": 25512
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9206,
+          "false_alarm_rate": 0.6136,
+          "precision": 0.3295,
+          "tp": 27862,
+          "fp": 56695,
+          "fn": 2402,
+          "tn": 35703
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8609,
+          "false_alarm_rate": 0.4858,
+          "precision": 0.3673,
+          "tp": 26054,
+          "fp": 44885,
+          "fn": 4210,
+          "tn": 47513
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.7887,
+          "false_alarm_rate": 0.3659,
+          "precision": 0.4138,
+          "tp": 23869,
+          "fp": 33809,
+          "fn": 6395,
+          "tn": 58589
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.7091,
+          "false_alarm_rate": 0.2594,
+          "precision": 0.4724,
+          "tp": 21460,
+          "fp": 23971,
+          "fn": 8804,
+          "tn": 68427
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6373,
+          "false_alarm_rate": 0.1823,
+          "precision": 0.5339,
+          "tp": 19287,
+          "fp": 16840,
+          "fn": 10977,
+          "tn": 75558
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5668,
+          "false_alarm_rate": 0.122,
+          "precision": 0.6035,
+          "tp": 17155,
+          "fp": 11273,
+          "fn": 13109,
+          "tn": 81125
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.5103,
+          "false_alarm_rate": 0.0804,
+          "precision": 0.6751,
+          "tp": 15443,
+          "fp": 7432,
+          "fn": 14821,
+          "tn": 84966
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 150,
+        "max_depth": 14,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8063,
+      "nodes": 141896,
+      "file_mb": 1.21,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9846,
+          "false_alarm_rate": 0.8548,
+          "precision": 0.2739,
+          "tp": 29797,
+          "fp": 78980,
+          "fn": 467,
+          "tn": 13418
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9773,
+          "false_alarm_rate": 0.8142,
+          "precision": 0.2822,
+          "tp": 29576,
+          "fp": 75234,
+          "fn": 688,
+          "tn": 17164
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9688,
+          "false_alarm_rate": 0.7729,
+          "precision": 0.291,
+          "tp": 29320,
+          "fp": 71419,
+          "fn": 944,
+          "tn": 20979
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8908,
+          "false_alarm_rate": 0.5641,
+          "precision": 0.3409,
+          "tp": 26959,
+          "fp": 52118,
+          "fn": 3305,
+          "tn": 40280
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.8172,
+          "false_alarm_rate": 0.4185,
+          "precision": 0.3901,
+          "tp": 24733,
+          "fp": 38672,
+          "fn": 5531,
+          "tn": 53726
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.6953,
+          "false_alarm_rate": 0.2547,
+          "precision": 0.472,
+          "tp": 21042,
+          "fp": 23534,
+          "fn": 9222,
+          "tn": 68864
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6211,
+          "false_alarm_rate": 0.1772,
+          "precision": 0.5345,
+          "tp": 18796,
+          "fp": 16369,
+          "fn": 11468,
+          "tn": 76029
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5542,
+          "false_alarm_rate": 0.1216,
+          "precision": 0.5989,
+          "tp": 16771,
+          "fp": 11233,
+          "fn": 13493,
+          "tn": 81165
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.4985,
+          "false_alarm_rate": 0.0799,
+          "precision": 0.6714,
+          "tp": 15086,
+          "fp": 7382,
+          "fn": 15178,
+          "tn": 85016
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 150,
+        "max_depth": 14,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8054,
+      "nodes": 101350,
+      "file_mb": 0.89,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9854,
+          "false_alarm_rate": 0.8602,
+          "precision": 0.2728,
+          "tp": 29822,
+          "fp": 79477,
+          "fn": 442,
+          "tn": 12921
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9785,
+          "false_alarm_rate": 0.8196,
+          "precision": 0.2811,
+          "tp": 29614,
+          "fp": 75729,
+          "fn": 650,
+          "tn": 16669
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9712,
+          "false_alarm_rate": 0.7822,
+          "precision": 0.2891,
+          "tp": 29393,
+          "fp": 72278,
+          "fn": 871,
+          "tn": 20120
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8977,
+          "false_alarm_rate": 0.5781,
+          "precision": 0.3372,
+          "tp": 27168,
+          "fp": 53411,
+          "fn": 3096,
+          "tn": 38987
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.8168,
+          "false_alarm_rate": 0.4194,
+          "precision": 0.3895,
+          "tp": 24720,
+          "fp": 38752,
+          "fn": 5544,
+          "tn": 53646
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.6971,
+          "false_alarm_rate": 0.2573,
+          "precision": 0.4702,
+          "tp": 21098,
+          "fp": 23775,
+          "fn": 9166,
+          "tn": 68623
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6232,
+          "false_alarm_rate": 0.1802,
+          "precision": 0.5312,
+          "tp": 18862,
+          "fp": 16647,
+          "fn": 11402,
+          "tn": 75751
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5577,
+          "false_alarm_rate": 0.1254,
+          "precision": 0.5929,
+          "tp": 16878,
+          "fp": 11590,
+          "fn": 13386,
+          "tn": 80808
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.5004,
+          "false_alarm_rate": 0.0826,
+          "precision": 0.6648,
+          "tp": 15143,
+          "fp": 7634,
+          "fn": 15121,
+          "tn": 84764
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8117,
+      "nodes": 339974,
+      "file_mb": 3.07,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9809,
+          "false_alarm_rate": 0.8222,
+          "precision": 0.281,
+          "tp": 29686,
+          "fp": 75974,
+          "fn": 578,
+          "tn": 16424
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9707,
+          "false_alarm_rate": 0.7742,
+          "precision": 0.2911,
+          "tp": 29378,
+          "fp": 71531,
+          "fn": 886,
+          "tn": 20867
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9383,
+          "false_alarm_rate": 0.6647,
+          "precision": 0.3162,
+          "tp": 28396,
+          "fp": 61418,
+          "fn": 1868,
+          "tn": 30980
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8648,
+          "false_alarm_rate": 0.4951,
+          "precision": 0.3639,
+          "tp": 26171,
+          "fp": 45750,
+          "fn": 4093,
+          "tn": 46648
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.7957,
+          "false_alarm_rate": 0.3756,
+          "precision": 0.4096,
+          "tp": 24082,
+          "fp": 34709,
+          "fn": 6182,
+          "tn": 57689
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.7035,
+          "false_alarm_rate": 0.2547,
+          "precision": 0.475,
+          "tp": 21292,
+          "fp": 23534,
+          "fn": 8972,
+          "tn": 68864
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6241,
+          "false_alarm_rate": 0.1726,
+          "precision": 0.5422,
+          "tp": 18888,
+          "fp": 15947,
+          "fn": 11376,
+          "tn": 76451
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5515,
+          "false_alarm_rate": 0.1116,
+          "precision": 0.6182,
+          "tp": 16692,
+          "fp": 10308,
+          "fn": 13572,
+          "tn": 82090
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.4947,
+          "false_alarm_rate": 0.0726,
+          "precision": 0.6905,
+          "tp": 14972,
+          "fp": 6712,
+          "fn": 15292,
+          "tn": 85686
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8107,
+      "nodes": 206734,
+      "file_mb": 1.91,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9821,
+          "false_alarm_rate": 0.8305,
+          "precision": 0.2792,
+          "tp": 29722,
+          "fp": 76739,
+          "fn": 542,
+          "tn": 15659
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9733,
+          "false_alarm_rate": 0.7836,
+          "precision": 0.2892,
+          "tp": 29455,
+          "fp": 72403,
+          "fn": 809,
+          "tn": 19995
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9427,
+          "false_alarm_rate": 0.6782,
+          "precision": 0.3129,
+          "tp": 28529,
+          "fp": 62660,
+          "fn": 1735,
+          "tn": 29738
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8686,
+          "false_alarm_rate": 0.5041,
+          "precision": 0.3608,
+          "tp": 26286,
+          "fp": 46577,
+          "fn": 3978,
+          "tn": 45821
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.8018,
+          "false_alarm_rate": 0.3881,
+          "precision": 0.4036,
+          "tp": 24265,
+          "fp": 35862,
+          "fn": 5999,
+          "tn": 56536
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.7085,
+          "false_alarm_rate": 0.2616,
+          "precision": 0.47,
+          "tp": 21441,
+          "fp": 24175,
+          "fn": 8823,
+          "tn": 68223
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6347,
+          "false_alarm_rate": 0.1832,
+          "precision": 0.5316,
+          "tp": 19210,
+          "fp": 16925,
+          "fn": 11054,
+          "tn": 75473
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5624,
+          "false_alarm_rate": 0.1211,
+          "precision": 0.6033,
+          "tp": 17021,
+          "fp": 11192,
+          "fn": 13243,
+          "tn": 81206
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.502,
+          "false_alarm_rate": 0.0785,
+          "precision": 0.677,
+          "tp": 15193,
+          "fp": 7249,
+          "fn": 15071,
+          "tn": 85149
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 150,
+        "max_depth": 28,
+        "min_samples_leaf": 5
+      },
+      "roc_auc": 0.8128,
+      "nodes": 605482,
+      "file_mb": 5.35,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9733,
+          "false_alarm_rate": 0.7822,
+          "precision": 0.2896,
+          "tp": 29456,
+          "fp": 72274,
+          "fn": 808,
+          "tn": 20124
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9519,
+          "false_alarm_rate": 0.704,
+          "precision": 0.3069,
+          "tp": 28808,
+          "fp": 65048,
+          "fn": 1456,
+          "tn": 27350
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9113,
+          "false_alarm_rate": 0.5926,
+          "precision": 0.335,
+          "tp": 27581,
+          "fp": 54753,
+          "fn": 2683,
+          "tn": 37645
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8494,
+          "false_alarm_rate": 0.4634,
+          "precision": 0.3752,
+          "tp": 25706,
+          "fp": 42813,
+          "fn": 4558,
+          "tn": 49585
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.774,
+          "false_alarm_rate": 0.3446,
+          "precision": 0.4239,
+          "tp": 23424,
+          "fp": 31838,
+          "fn": 6840,
+          "tn": 60560
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.6932,
+          "false_alarm_rate": 0.2419,
+          "precision": 0.4842,
+          "tp": 20979,
+          "fp": 22347,
+          "fn": 9285,
+          "tn": 70051
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6166,
+          "false_alarm_rate": 0.1639,
+          "precision": 0.5521,
+          "tp": 18661,
+          "fp": 15141,
+          "fn": 11603,
+          "tn": 77257
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5481,
+          "false_alarm_rate": 0.1062,
+          "precision": 0.6284,
+          "tp": 16588,
+          "fp": 9809,
+          "fn": 13676,
+          "tn": 82589
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.4948,
+          "false_alarm_rate": 0.0705,
+          "precision": 0.697,
+          "tp": 14975,
+          "fp": 6511,
+          "fn": 15289,
+          "tn": 85887
+        }
+      ]
+    },
+    {
+      "setting": {
+        "class_weight": "balanced_subsample",
+        "n_estimators": 150,
+        "max_depth": 28,
+        "min_samples_leaf": 10
+      },
+      "roc_auc": 0.8127,
+      "nodes": 334350,
+      "file_mb": 3.13,
+      "cutoffs": [
+        {
+          "cutoff": 0.2,
+          "recall": 0.9771,
+          "false_alarm_rate": 0.8023,
+          "precision": 0.2851,
+          "tp": 29571,
+          "fp": 74133,
+          "fn": 693,
+          "tn": 18265
+        },
+        {
+          "cutoff": 0.25,
+          "recall": 0.9588,
+          "false_alarm_rate": 0.7248,
+          "precision": 0.3023,
+          "tp": 29018,
+          "fp": 66966,
+          "fn": 1246,
+          "tn": 25432
+        },
+        {
+          "cutoff": 0.3,
+          "recall": 0.9214,
+          "false_alarm_rate": 0.6163,
+          "precision": 0.3287,
+          "tp": 27885,
+          "fp": 56947,
+          "fn": 2379,
+          "tn": 35451
+        },
+        {
+          "cutoff": 0.35,
+          "recall": 0.8609,
+          "false_alarm_rate": 0.485,
+          "precision": 0.3677,
+          "tp": 26055,
+          "fp": 44811,
+          "fn": 4209,
+          "tn": 47587
+        },
+        {
+          "cutoff": 0.4,
+          "recall": 0.79,
+          "false_alarm_rate": 0.3661,
+          "precision": 0.4141,
+          "tp": 23908,
+          "fp": 33828,
+          "fn": 6356,
+          "tn": 58570
+        },
+        {
+          "cutoff": 0.45,
+          "recall": 0.7097,
+          "false_alarm_rate": 0.2598,
+          "precision": 0.4723,
+          "tp": 21479,
+          "fp": 24001,
+          "fn": 8785,
+          "tn": 68397
+        },
+        {
+          "cutoff": 0.5,
+          "recall": 0.6374,
+          "false_alarm_rate": 0.1829,
+          "precision": 0.533,
+          "tp": 19289,
+          "fp": 16900,
+          "fn": 10975,
+          "tn": 75498
+        },
+        {
+          "cutoff": 0.55,
+          "recall": 0.5693,
+          "false_alarm_rate": 0.1221,
+          "precision": 0.6043,
+          "tp": 17230,
+          "fp": 11282,
+          "fn": 13034,
+          "tn": 81116
+        },
+        {
+          "cutoff": 0.6,
+          "recall": 0.5093,
+          "false_alarm_rate": 0.0799,
+          "precision": 0.6762,
+          "tp": 15414,
+          "fp": 7381,
+          "fn": 14850,
+          "tn": 85017
+        }
+      ]
+    }
+  ]
+}

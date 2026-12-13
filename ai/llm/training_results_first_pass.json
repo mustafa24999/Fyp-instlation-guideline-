@@ -1,0 +1,10 @@
+{
+  "check_names": 2000,
+  "accuracy": 0.7905,
+  "phishing_caught": 719,
+  "false_alarms": 154,
+  "phishing_missed": 265,
+  "train_loss": 0.18692927893313616,
+  "base_model": "Qwen2.5-1.5B-Instruct",
+  "seed": 42
+}

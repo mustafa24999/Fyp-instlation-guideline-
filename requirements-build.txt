@@ -1,0 +1,2 @@
+# Only needed to BUILD ThreatSift.exe (step 6). The app itself does not need this.
+pyinstaller==6.22.3

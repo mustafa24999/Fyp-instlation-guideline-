@@ -1,0 +1,266 @@
+{
+  "name": "ThreatSift URL model",
+  "version": 1,
+  "created": "2026-10-24",
+  "dataset": "PhiUSIIL Phishing URL Dataset (Prasad & Chandra, 2024), UCI dataset 967, CC BY 4.0, paper doi:10.1016/j.cose.2023.103545",
+  "looks_at": "registered domain only (name + suffix)",
+  "algorithm": "RandomForestClassifier",
+  "params": {
+    "n_estimators": 60,
+    "max_depth": 14,
+    "min_samples_leaf": 5,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "sklearn_version": "1.9.1",
+  "prep": {
+    "rows_in_csv": 235795,
+    "invalid_urls": 0,
+    "ip_or_no_domain": 608,
+    "conflicting_domains_removed": 120,
+    "unique_domains": 175232
+  },
+  "train_rows": 122662,
+  "test_rows": 52570,
+  "train_phishing_share": 0.2467,
+  "metrics_on_test": {
+    "accuracy": 0.8279,
+    "precision": 0.8714,
+    "recall": 0.3548,
+    "f1": 0.5043,
+    "roc_auc": 0.8044,
+    "confusion_matrix": {
+      "true_negative": 38920,
+      "false_positive": 679,
+      "false_negative": 8369,
+      "true_positive": 4602
+    }
+  },
+  "export_max_difference": 1.3236542651534622e-07,
+  "feature_importance": [
+    [
+      "trigram_phishing_score",
+      0.3448
+    ],
+    [
+      "tld_cf",
+      0.0517
+    ],
+    [
+      "tld_top",
+      0.0508
+    ],
+    [
+      "digit_count",
+      0.0481
+    ],
+    [
+      "tld_org",
+      0.0446
+    ],
+    [
+      "label_length",
+      0.0442
+    ],
+    [
+      "digit_ratio",
+      0.0424
+    ],
+    [
+      "tld_ga",
+      0.038
+    ],
+    [
+      "tld_xyz",
+      0.0353
+    ],
+    [
+      "tld_ml",
+      0.0333
+    ],
+    [
+      "suffix_length",
+      0.033
+    ],
+    [
+      "char_entropy",
+      0.029
+    ],
+    [
+      "max_digit_run",
+      0.028
+    ],
+    [
+      "tld_other",
+      0.0277
+    ],
+    [
+      "suffix_parts",
+      0.0218
+    ],
+    [
+      "vowel_ratio",
+      0.0179
+    ],
+    [
+      "hyphen_count",
+      0.0156
+    ],
+    [
+      "unique_char_ratio",
+      0.0145
+    ],
+    [
+      "tld_gq",
+      0.0139
+    ],
+    [
+      "max_consonant_run",
+      0.0122
+    ],
+    [
+      "tld_uk",
+      0.008
+    ],
+    [
+      "keyword_hits",
+      0.0067
+    ],
+    [
+      "tld_com",
+      0.0058
+    ],
+    [
+      "brand_in_label",
+      0.0045
+    ],
+    [
+      "tld_info",
+      0.0038
+    ],
+    [
+      "tld_de",
+      0.0035
+    ],
+    [
+      "tld_cn",
+      0.003
+    ],
+    [
+      "tld_jp",
+      0.0029
+    ],
+    [
+      "tld_ru",
+      0.0027
+    ],
+    [
+      "tld_br",
+      0.0017
+    ],
+    [
+      "tld_edu",
+      0.0015
+    ],
+    [
+      "tld_pl",
+      0.0012
+    ],
+    [
+      "tld_net",
+      0.0011
+    ],
+    [
+      "tld_it",
+      0.001
+    ],
+    [
+      "tld_nl",
+      0.001
+    ],
+    [
+      "tld_au",
+      0.0009
+    ],
+    [
+      "tld_ca",
+      0.0009
+    ],
+    [
+      "tld_us",
+      0.0005
+    ],
+    [
+      "tld_gov",
+      0.0005
+    ],
+    [
+      "tld_co",
+      0.0005
+    ],
+    [
+      "tld_in",
+      0.0003
+    ],
+    [
+      "tld_cz",
+      0.0002
+    ],
+    [
+      "tld_ie",
+      0.0002
+    ],
+    [
+      "tld_fr",
+      0.0001
+    ],
+    [
+      "tld_za",
+      0.0001
+    ],
+    [
+      "is_punycode",
+      0.0001
+    ],
+    [
+      "tld_be",
+      0.0001
+    ],
+    [
+      "tld_eu",
+      0.0001
+    ],
+    [
+      "tld_ch",
+      0.0
+    ],
+    [
+      "tld_gr",
+      0.0
+    ],
+    [
+      "tld_ro",
+      0.0
+    ],
+    [
+      "tld_nz",
+      0.0
+    ],
+    [
+      "tld_at",
+      0.0
+    ],
+    [
+      "tld_es",
+      0.0
+    ],
+    [
+      "tld_se",
+      0.0
+    ],
+    [
+      "tld_io",
+      0.0
+    ]
+  ]
+}

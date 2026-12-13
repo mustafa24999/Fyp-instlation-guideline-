@@ -1,0 +1,28 @@
+.venv/
+# tools added to Claude Code on this PC (e.g. the impeccable skill): not part of the project
+.claude/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+# step 6: PyInstaller output (re-create it with build_exe.bat)
+build/
+dist/
+*.spec
+installer/Output/
+# the training dataset is large and downloaded separately (see ai/README.md)
+*.csv
+# step 5: the made-up test files (re-create them with evaluation/build_file_set.py)
+evaluation/data/files/
+# keep the evaluation lists and results (the *.csv rule above would hide them)
+!evaluation/data/malaysia_urls.csv
+!evaluation/data/malaysia_real_scams.csv
+!evaluation/data/files_manifest.csv
+!evaluation/reports/*.csv
+# ...but not the item list of the full PhiUSIIL test set (about 105,000 rows; run the scripts again to re-create it).
+# The PhiUSIIL link lists in evaluation/data stay ignored too: they are re-made from the dataset.
+evaluation/reports/phiusiil_holdout_items.csv
+# LLM training data (rebuilt by ai/llm/make_llm_dataset.py) and the trained model file
+ai/data/llm/
+*.gguf
+ai/llm/Modelfile

@@ -1,0 +1,33 @@
+﻿name,should_warn,group,trick,why,location,size_bytes,sha256
+report.pdf,no,normal (made here),,A normal one-page PDF.,files/report.pdf,591,a908316ca956ca3efd9dbe21625af25d4d426b854b6e90b90ed49cfd1b04d9c9
+photo.jpg,no,normal (made here),,A normal JPEG photo.,files/photo.jpg,949,c80616aff86e5df4fb2a82e87a75bcd9d5140b6538491d9803f7f633f7e6a485
+diagram.png,no,normal (made here),,A normal PNG picture.,files/diagram.png,500,cd740b0551840539c144c710a39c9959df7ea54c45cb2bc66752076b2214cffe
+letter.docx,no,normal (made here),,A normal Word document without macros.,files/letter.docx,1296,2d2407ce7fdc7ab61c7af68b1abc7c083f2911ffe207aed4a44bcded33f69b34
+notes.txt,no,normal (made here),,Plain text.,files/notes.txt,34,d5e3df5752fb1af0a7a01f7783c0261041604d539bf5e479be72a58fb6631800
+contacts.csv,no,normal (made here),,A normal spreadsheet export.,files/contacts.csv,29,e5c3299b17c24c4d551a75bd906ca69224ed263b2f5d77301f7aaf7a7514b9ca
+page.html,no,normal (made here),,A normal saved web page.,files/page.html,72,4ced098d1891330fc66cfcd68c6ea81a8acb2d3cfab7ade56345838efd51e868
+holiday_photos.zip,no,normal (made here),,A normal ZIP of photos and notes.,files/holiday_photos.zip,1174,62ea1db5eba8137f0bc1f4148864290f8bb222f1ba23232ae256dd77d998d7d7
+invoice.pdf.exe,yes,trick (made here),double extension,A program named to look like a PDF: Windows often hides the last '.exe'.,files/invoice.pdf.exe,523,c31d427be79979f0122be6b8d50e7d12c40c8578c502c8ea6c158ffd86f7f9c8
+photo.jpg.scr,yes,trick (made here),double extension,A screensaver program (.scr runs like .exe) named to look like a photo.,files/photo.jpg.scr,523,c31d427be79979f0122be6b8d50e7d12c40c8578c502c8ea6c158ffd86f7f9c8
+report‮fdp.exe,yes,trick (made here),hidden right-to-left mark,Shows on screen as 'reportexe.pdf': a hidden character reverses the end of the name.,files/report‮fdp.exe,523,c31d427be79979f0122be6b8d50e7d12c40c8578c502c8ea6c158ffd86f7f9c8
+statement.pdf,yes,trick (made here),wrong extension,"Named .pdf, but the content is a program.",files/statement.pdf,523,c31d427be79979f0122be6b8d50e7d12c40c8578c502c8ea6c158ffd86f7f9c8
+document.docx,yes,trick (made here),wrong extension,"Named .docx, but the content is a program.",files/document.docx,523,c31d427be79979f0122be6b8d50e7d12c40c8578c502c8ea6c158ffd86f7f9c8
+setup.exe,yes,trick (made here),packed program,"A program whose content looks random, as packed malware does to hide from scanners.",files/setup.exe,200064,b02b54728de2d5c9f547c0768d3ab395ecc8f30c863112bcf8b81067e4c0e0e3
+invoice.zip,yes,trick (made here),program inside ZIP,A ZIP holding a program with a double extension.,files/invoice.zip,651,ec133035a5d877d1a93e0483adf8159bf143e4055c30e419b0abc78cea0f8de0
+documents.zip,yes,trick (made here),program inside ZIP,A ZIP holding a program disguised as report.pdf (found by its first bytes).,files/documents.zip,641,4f0c80273e2c1941628789c311fe81467f33dfe25c309fc842a9468358e073fd
+payment.zip,yes,trick (made here),password-protected ZIP,A password-protected ZIP holding a program; scanners cannot look inside.,files/payment.zip,643,514a3eff2aebdecd59b9a163c0c8307b040b9b2d4b14dbbabcab9df87b348d5a
+form.docm,yes,trick (made here),macro document,A Word document with a macro part (macros are a common way to deliver malware).,files/form.docm,1442,4ecd045f31ca20ad693d9da4daa99964e9943677986adfe4de1ed17b59cb3285
+budget.xlsm,yes,trick (made here),macro document,An Excel workbook with a macro part.,files/budget.xlsm,400,ddabe49c41a9a1df6788d4cf7e83ef50d99c460a290ef734a3d167b7d19a05d6
+salary_slip.doc,yes,trick (made here),macro document,An old-style Word document with a macro stream.,files/salary_slip.doc,544,acb04a40ef3e8df8ed245cf8cbdf801fb5470a2650d41a971dcf8454db24f660
+notepad.exe,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\System32\notepad.exe,360448,2d0b3948c1edc5c6a1d1f3e3658613252cfbbfa1b98b46cb7cc8e5bf2efb158f
+calc.exe,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\System32\calc.exe,49152,621ba3934afc45c35a4ee16386f4da30119f39fa243e8dc8fef3491a76f829d8
+cmd.exe,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\System32\cmd.exe,339968,ccd79a7568ea9240ccd6fe124807b9d3e4dbc3a4cf92954299ac3029f4a91d02
+explorer.exe,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\explorer.exe,3358576,eee840f2bce235dce1da0a5f4eacdb94a2bfb11acf13822d7dbcd243273219c3
+powershell.exe,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,495616,d8f182560210d43baaf767d482ad1dc1207372522e91413b9d5e515a875e552d
+msiexec.exe,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\System32\msiexec.exe,180224,1897eeeb5a299cd7fdd82142d0534122c9a034d2943f991d3f2077d69114fa09
+kernel32.dll,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\System32\kernel32.dll,862016,970e5e15eed7d53c8b88e06ddc71884c31804f1cb5286abf01fbce39b7f0e29f
+arial.ttf,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\Fonts\arial.ttf,1045956,edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404
+img0.jpg,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\Web\Wallpaper\Windows\img0.jpg,1602752,a37491a5e479e191cfe547b484426037455ce8aacff7ab15f91925330c24864f
+Alarm01.wav,no,normal (Windows),,A normal file that comes with Windows.,C:\Windows\Media\Alarm01.wav,491516,46c758f03534be1a2247413e7e5d92bcfdae1986f8f7f9fcaeabd3a72d131a2b
+eicar.com,yes,test virus (EICAR),known test virus,The standard antivirus test file under its usual name.,memory,68,275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+eicar.txt,yes,test virus (EICAR),"known test virus, innocent name",The same test file named as plain text: only its content (its hash) shows what it is.,memory,68,275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
