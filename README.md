@@ -18,15 +18,16 @@ The same guide with pictures of each step is in **`ThreatSift_Installation_Guide
 | Admin rights | Not needed (ThreatSift installs for the current user only) |
 | Internet | Not needed for the local checks. Only needed for VirusTotal (optional) and for downloading |
 
-## Downloads (GitHub Releases page of this repository)
+## Downloads (in this repository)
 
-| File | Size | SHA-256 | Needed? |
+| File (click to open, then press the Download button) | Size | SHA-256 | Needed? |
 |---|---|---|---|
-| `ThreatSift-Setup.exe` | 87.3 MB | `fe99bdabb300b8debd9404d25fcc2d1dd0ec395d3b88081ae5b4af2350ec5360` | Yes |
-| `Qwen2.5-1.5B-Instruct.Q8_0.gguf` | 1.65 GB | `5c0e47d97564d4618ce530c581289d56e3ff4a20e2d162c741d701d1ce201137` | Optional (language model) |
+| [`release/ThreatSift-Setup.exe`](https://github.com/mustafa24999/Fyp-instlation-guideline-/blob/main/release/ThreatSift-Setup.exe) | 87.3 MB | `fe99bdabb300b8debd9404d25fcc2d1dd0ec395d3b88081ae5b4af2350ec5360` | Yes |
+| [`install/Qwen2.5-1.5B-Instruct.Q8_0.gguf`](https://github.com/mustafa24999/Fyp-instlation-guideline-/blob/main/install/Qwen2.5-1.5B-Instruct.Q8_0.gguf) | 1.65 GB | `5c0e47d97564d4618ce530c581289d56e3ff4a20e2d162c741d701d1ce201137` | Optional (language model) |
 
 The `.gguf` file is ThreatSift's own fine-tuned version of Qwen2.5-1.5B-Instruct (Apache 2.0 licence),
 trained to label website names as phishing or legitimate. The file name comes from the training tool.
+It is stored with Git LFS, so **Download ZIP** does not include it: download it on its own with the link above.
 
 To check a download, open PowerShell in the download folder and run `Get-FileHash ThreatSift-Setup.exe`.
 The hash must equal the one in the table.
@@ -35,7 +36,7 @@ The hash must equal the one in the table.
 
 ## Step 1: Install ThreatSift
 
-1. Download `ThreatSift-Setup.exe` from the Releases page.
+1. Download `release/ThreatSift-Setup.exe` (link in the table above).
 2. Double-click it. If Windows SmartScreen says "Windows protected your PC", click **More info**, then
    **Run anyway** (the installer is not code-signed).
 3. Click **Next** and **Install**. It installs into `%LOCALAPPDATA%\Programs\ThreatSift` in about 15 seconds.
@@ -63,7 +64,7 @@ Without this step ThreatSift still works: the built-in Random Forest model is us
 
 1. Install **Ollama** from https://ollama.com/download (free). Keep it running (it sits in the tray).
 2. Download this repository (green **Code** button > **Download ZIP**) and unzip it.
-3. Put `Qwen2.5-1.5B-Instruct.Q8_0.gguf` into the `install` folder.
+3. Download `Qwen2.5-1.5B-Instruct.Q8_0.gguf` (link in the table above) and put it into the unzipped `install` folder.
 4. Double-click `install\install_llm.bat`. It runs `ollama create threatsift-llm -f Modelfile`.
 5. In ThreatSift open the **System** page: under **AI models** the language model shows as **running**.
 
@@ -124,7 +125,8 @@ The full source code is in this repository.
 | `evaluation` | Test sets, evaluation scripts and result reports |
 | `tests` | Automated tests (pytest) |
 | `installer` | Inno Setup script for `ThreatSift-Setup.exe` |
-| `install` | Modelfile and script for the language model |
+| `release` | The ready-made installer, `ThreatSift-Setup.exe` (built from this code, commit 9443ff2 of the project) |
+| `install` | The language model file, its Modelfile and the install script |
 
 1. Install **Python 3.15** (64-bit) from https://www.python.org.
 2. Run `setup.bat` (makes `.venv` and installs `requirements.txt`).

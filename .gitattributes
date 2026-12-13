@@ -3,3 +3,4 @@
 # so these files are always kept byte for byte as they were committed.
 evaluation/data/malaysia_real_scams.csv -text
 evaluation/data/*.frozen.json -text
+*.gguf filter=lfs diff=lfs merge=lfs -text
